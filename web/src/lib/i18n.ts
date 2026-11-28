@@ -7,7 +7,7 @@ const dict = {
     brand: "Cosmic Triad",
     nav: { signIn: "Sign in", week: "My week", profile: "Profile", credits: "credits", getCredits: "Get credits", reading: "Reading" },
     landing: {
-      title: "Your reading, in one step.",
+      title: "Your reading, in one single step.",
       subtitle: "Birth data stays in your browser. The reading appears as soon as you press the button.",
       systems: { WESTERN: "Western", CHINESE: "Chinese", NUMEROLOGY: "Numerology" } as Record<string, string>,
       name: "Name", namePh: "Ana", date: "Birth date", time: "Time (optional)", place: "Birth place",
